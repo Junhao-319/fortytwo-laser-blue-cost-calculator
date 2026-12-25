@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://junhao-319.github.io/fortytwo-laser-blue-cost-calculator/sitemap.xml
